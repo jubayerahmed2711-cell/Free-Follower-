@@ -1,0 +1,5 @@
+{
+  "name": "Free Followers Pro",
+  "description": "Get free followers for your social media accounts instantly.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
